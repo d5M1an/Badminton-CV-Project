@@ -1,4 +1,3 @@
-# Highlights
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/7151ee40-bdab-4b08-9488-9268f6a2bd43" />
 
 
@@ -9,7 +8,13 @@ It uses a custom **YOLO11** object detection model (`best.pt`) trained on a publ
 
 # Learning Overview
 ## Initial Objectives
+- **Detect a fast-moving shuttlecock with in-match footage** using a **YOLO11** object detection model to reliably locate the shuttlecock across video frames.
+- **Map court boundaries within a video space** using OpenCV edge detection (`Canny`), Hough line transforms (`HoughLinesP`), and a defined polygon Region of Interest (ROI).
+-  **Track the shuttlecock's motion and landing events** by monitoring the shuttlecock's vertical movement (`dy`) and movement over the course of video frames ie. post-fall stillness (`STILL_RADIUS_PX` over `GROUND_CHECK_SEC`) to determine when the shuttlecock as hit the ground and a rally has ended.
+-  **Make a call (IN/OUT) whenever a rally has ended** by checking whether the shuttlecock's ground contact point (`(cx, y2)`) falls inside or outside the polygonal ROI and display the call on screen
 ## Challenges
+## Limitations
+- There are still some inconsistencies when it comes to detecting the shuttlecock at very high speeds ie. at the instance of a smash shot.
 
 # Installation Instructions
 This project manages its environment with **Pixi** (`.pixi` environment in **VS Code**). 
