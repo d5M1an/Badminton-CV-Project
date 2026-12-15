@@ -31,7 +31,7 @@ This project manages its environment with **Pixi** (`.pixi` environment in **VS 
 
 ### 3. Running the programme
 - ```bash
-   pixi run python <file-name>
+   pixi run python main.py
 
 ## Project Structure
 After cloning the repository, your project folder should look like this:
