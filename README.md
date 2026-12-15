@@ -29,6 +29,10 @@ This project manages its environment with **Pixi** (`.pixi` environment in **VS 
    git clone https://github.com/d5M1an/Badminton-CV-Project.git
    cd Badminton-CV-Project
 
+### 3. Running the programme
+- ```bash
+   pixi run python <file-name>
+
 ## Project Structure
 After cloning the repository, your project folder should look like this:
 
@@ -38,7 +42,7 @@ After cloning the repository, your project folder should look like this:
 ├── README.md           # Project documentation
 ├── best.pt             # Trained YOLO11 shuttlecock detection file
 ├── courttrack.py       # Court line/ROI tracking script
-├── final.py            # Main/final tracking & line-call pipeline
+├── main.py             # Main/final tracking & line-call pipeline
 ├── finalrender.jpg     # Saved output frame from video playback
 ├── pixi.lock           # Pixi lockfile for reproducible dependencies
 ├── pixi.toml           # Pixi environment configuration
