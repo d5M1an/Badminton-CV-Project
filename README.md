@@ -19,13 +19,16 @@ It uses a custom **YOLO11** object detection model (`best.pt`) trained on a publ
 # Installation Instructions
 This project manages its environment with **Pixi** (`.pixi` environment in **VS Code**). 
 
+### 1. Requirements
+- You must have **git** installed to use this repo.
+
 ### 1. Install Pixi
 - **macOS/Linux:** `curl -fsSL https://pixi.sh/install.sh | sh`
 - **Windows (Powershell):** `winget install prefix-dev.pixi`
 
 ### 2. Clone the repository and enter the project folder
 - ```bash
-   git clone <https://github.com/d5M1an/Badminton-CV-Project/edit/main/README.md>
+   git clone <https://github.com/d5M1an/Badminton-CV-Project.git>
    cd <Badminton-CV-Project>
 
 ## Project Structure
